@@ -21,7 +21,7 @@ public class App {
 
 
         int cantidadEstudiantes = 60_000_000;
-        int cantidadConsultas = 40_000;
+        int cantidadCogitnsultas = 40_000;
 
         System.out.println("Generando estudiantes ...");
     
